@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<body lang="en">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Car Rental</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav>
+    <div class="logo"><img src="images/logo.png" alt="">
+      <a href="#" class="nav-logo">Car Rental</a>
+    </div>
+
+    
+    <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="vehicles.html">Vehicles</a></li>
+    <li><a href="details.html">Details</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-contact">
+    <div class="nav-contact-icon"></div>
+    <div>
+        <p class="nav-contact-label">Need help?</p>
+        <p class="nav-contact-number">+996 247-1680</p>
+    </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+    <h1>Experience the road like never before</h1>
+    <p>Aliquam adipiscing velit semper morbi. Purus non eu cursus porttitor tristique et gravida. Quis nunc interdum gravida ullamcorper</p>
+    <a href="#" class="btn-view-all">View all cars</a>
+    </div>
+    <div class="hero-car">
+    <img src="images/car.jpg" alt="Car" />
+    </div>
+    <div class="booking-card">
+    <h3>Book your car</h3>
+    <select name="car-type">
+        <option value="">Car type</option>
+        <option value="sedan">Sedan</option>
+        <option value="suv">SUV</option>
+        <option value="sport">Sport</option>
+    </select>
+    <select name="place-rental">
+        <option value="">Place of rental</option>
+        <option value="new-york">New York</option>
+        <option value="los-angeles">Los Angeles</option>
+    </select>
+    <select name="place-return">
+        <option value="">Place of return</option>
+        <option value="new-york">New York</option>
+        <option value="los-angeles">Los Angeles</option>
+    </select>
+      <input type="date" name="rental-date" />
+      <input type="date" name="return-date" />
+      <button type="button" class="btn-book">Book now</button>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-section">
+    <div class="why-image">
+      <img src="images/why-us.png" alt="Why choose us" />
+    </div>
+    <div class="why-content">
+      <h2>Why choose our service?</h2>
+      <div class="step">
+        <span class="step-num">1</span>
+        <div>
+          <h4>Erat at semper</h4>
+          <p>Non amet fermentum est in enim at sit ullamcorper. Sit elementum rhoncus nullam feugiat. Risus sem fermentum...</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <div>
+          <h4>Urna nec vivamus risus duis arcu</h4>
+          <p>Aliquam adipiscing velit semper morbi. Purus non eu cursus porttitor tristique et gravida. Quis nunc interdum gravida ullamcorper</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <div>
+          <h4>Lobortis euismod imperdiet tempus</h4>
+          <p>Viverra scelerisque mauris et nullam molestie et. Augue adipiscing praesent nisl cras nunc luctus viverra nisi</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">4</span>
+        <div>
+          <h4>Cras nulla aliquet nam eleifend amet et</h4>
+          <p>Aliquam adipiscing velit semper morbi. Purus non eu cursus porttitor tristique et gravida. Quis nunc interdum gravida ullamcorper sed integer. Quisque eleifend tincidunt vulputate libero</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAR LISTINGS -->
+  <section class="cars-section">
+    <div class="section-header">
+      <h2>Choose the car that suits you</h2>
+      <a href="#" class="view-all">View All</a>
+    </div>
+    <div class="cars-grid">
+
+      <div class="car-card">
+        <div class="car-img">
+          <img src="images/mercedes-sedan.png" alt="Mercedes Sedan" />
+        </div>
+        <div class="car-info">
+          <div class="car-name-row">
+            <span class="car-name">Mercedes</span>
+            <div class="car-price">
+              <span class="amount">$25</span>
+              <span class="per">per day</span>
+            </div>
+          </div>
+          <p class="car-type">Sedan</p>
+          <div class="car-features">
+            <span>Automat</span>
+            <span>PB 95</span>
+            <span>Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-img">
+          <img src="images/mercedes-sport.png" alt="Mercedes Sport" />
+        </div>
+        <div class="car-info">
+          <div class="car-name-row">
+            <span class="car-name">Mercedes</span>
+            <div class="car-price">
+              <span class="amount">$50</span>
+              <span class="per">per day</span>
+            </div>
+          </div>
+          <p class="car-type">Sport</p>
+          <div class="car-features">
+            <span>Automat</span>
+            <span>PB 95</span>
+            <span>Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-img">
+          <img src="images/mercedes-sedan-2.png" alt="Mercedes Sedan" />
+        </div>
+        <div class="car-info">
+          <div class="car-name-row">
+            <span class="car-name">Mercedes</span>
+            <div class="car-price">
+              <span class="amount">$45</span>
+              <span class="per">per day</span>
+            </div>
+          </div>
+          <p class="car-type">Sedan</p>
+          <div class="car-features">
+            <span>Automat</span>
+            <span>PB 95</span>
+            <span>Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-img">
+          <img src="images/porsche-suv.png" alt="Porsche SUV" />
+        </div>
+        <div class="car-info">
+          <div class="car-name-row">
+            <span class="car-name">Porsche</span>
+            <div class="car-price">
+              <span class="amount">$40</span>
+              <span class="per">per day</span>
+            </div>
+          </div>
+          <p class="car-type">SUV</p>
+          <div class="car-features">
+            <span>Automat</span>
+            <span>PB 95</span>
+            <span>Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-img">
+          <img src="images/toyota-sedan.png" alt="Toyota Sedan" />
+        </div>
+        <div class="car-info">
+          <div class="car-name-row">
+            <span class="car-name">Toyota</span>
+            <div class="car-price">
+              <span class="amount">$35</span>
+              <span class="per">per day</span>
+            </div>
+          </div>
+          <p class="car-type">Sedan</p>
+          <div class="car-features">
+            <span>Automat</span>
+            <span>PB 95</span>
+            <span>Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-img">
+          <img src="images/porsche-suv-2.png" alt="Porsche SUV" />
+        </div>
+        <div class="car-info">
+          <div class="car-name-row">
+            <span class="car-name">Porsche</span>
+            <div class="car-price">
+              <span class="amount">$50</span>
+              <span class="per">per day</span>
+            </div>
+          </div>
+          <p class="car-type">SUV</p>
+          <div class="car-features">
+            <span>Automat</span>
+            <span>PB 95</span>
+            <span>Air Conditioner</span>
+          </div>
+          <button class="btn-details">View Details</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <h2>Facts In Numbers</h2>
+    <p>Amet cras hac orci lacus. Faucibus ipsum arcu lectus nibh sapien bibendum ullamcorper in. Diam tincidunt tincidunt erat at semper fermentum</p>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"></div>
+        <div>
+          <p class="stat-number">540+</p>
+          <p class="stat-label">Cars</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"></div>
+        <div>
+          <p class="stat-number">20k+</p>
+          <p class="stat-label">Customers</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"></div>
+        <div>
+          <p class="stat-number">25+</p>
+          <p class="stat-label">Years</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"></div>
+        <div>
+          <p class="stat-number">20m+</p>
+          <p class="stat-label">Miles</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP DOWNLOAD -->
+  <section class="app-section">
+    <div class="app-text">
+      <h2>Download mobile app</h2>
+      <p>Imperdiet ut tristique viverra nunc. Ultrices orci vel auctor cursus turpis nibh placerat massa. Fermentum urna ut at et in. Turpis aliquet cras hendrerit enim condimentum. Condimentum interdum risus bibendum urna</p>
+      <div class="app-badges">
+        <a href="#" class="badge-appstore">
+          <img src="images/appstore-badge.png" alt="Download on the App Store" />
+        </a>
+        <a href="#" class="badge-googleplay">
+          <img src="images/googleplay-badge.png" alt="Get it on Google Play" />
+        </a>
+      </div>
+    </div>
+    <div class="app-phones">
+      <img src="images/phone-mockup-1.png" alt="App screenshot" class="phone-1" />
+      <img src="images/phone-mockup-2.png" alt="App screenshot" class="phone-2" />
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-section">
+    <div class="cta-left">
+      <h2>Enjoy every mile with adorable companionship.</h2>
+      <p>Amet cras hac orci lacus. Faucibus ipsum arcu lectus nibh sapien bibendum ullamcorper in. Diam tincidunt tincidunt erat</p>
+    </div>
+    <div class="cta-right">
+      <div class="cta-search">
+        <input type="text" placeholder="City" />
+        <button type="button">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">Car Rental</a>
+        <p>Faucibus faucibus pellentesque dictum turpis. Id pellentesque turpis massa a id iaculis lorem t...</p>
+        <div class="socials">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">X</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"></div>
+          <div>
+            <p class="label">Address</p>
+            <p>Oxford Ave. Cary, NC 27511</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"></div>
+          <div>
+            <p class="label">Email</p>
+            <p>nwiger@yahoo.com</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"></div>
+          <div>
+            <p class="label">Phone</p>
+            <p>+537 547-6401</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Useful links</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">F.A.Q</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Vehicles</h4>
+        <ul>
+          <li><a href="#">Sedan</a></li>
+          <li><a href="#">Cabriolet</a></li>
+          <li><a href="#">Pickup</a></li>
+          <li><a href="#">Minivan</a></li>
+          <li><a href="#">SUV</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Download App</h4>
+        <a href="#"><img src="images/appstore-badge.png" alt="App Store" /></a>
+        <a href="#"><img src="images/googleplay-badge.png" alt="Google Play" /></a>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© Copyright Car Rental 2024. Design by Figma.guru</p>
+    </div>
+  </footer>
+
+</body>
+</html>
